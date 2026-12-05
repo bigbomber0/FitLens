@@ -1,7 +1,8 @@
 <!DOCTYPE html>
 <html lang="ja" class="light">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="UTF-8"> 
+  <link rel="manifest" href="manifest.json">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>FitLens - パーソナルサイズ判定</title>
   <!-- Home Screen / Browser Tab App Icons (Clothing Motif SVG) -->
@@ -1498,6 +1499,11 @@
         default:
           return 'bg-gray-100 text-gray-800 dark:bg-gray-800 dark:text-gray-200';
       }
+    }
+  </script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('data:application/javascript,self.addEventListener("fetch",()=>{})').catch(()=>{});
     }
   </script>
 </body>
