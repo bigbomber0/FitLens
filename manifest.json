@@ -1,0 +1,17 @@
+{
+  "name": "FitLens - パーソナルサイズ判定",
+  "short_name": "FitLens",
+  "start_url": "/FitLens/",
+  "scope": "/FitLens/",
+  "display": "standalone",
+  "background_color": "#F6F9F7",
+  "theme_color": "#2A6B53",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='128' fill='%232A6B53'/%3E%3Cpath d='M192 136c0-35.3 28.7-64 64-64s64 28.7 64 64c0 26-15.6 48.4-38 58.4L256 208l-26-13.6C207.6 184.4 192 162 192 136z' fill='none' stroke='%23B0F1D3' stroke-width='24' stroke-linecap='round'/%3E%3Cpath d='M104 248l88-56h128l88 56-40 72-48-24v128H192V296l-48 24-40-72z' fill='%23B0F1D3'/%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
